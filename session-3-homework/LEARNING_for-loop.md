@@ -1,0 +1,1 @@
+With a help of ai I created the countdown timer which gonna ask you how many seconds yo want to countdown and I made it like this "for _ in range(10**6)" which means that it can count 1000000 seconds maximum. After counting given by user seconds it will break the code and return question which asks you to continue like "Type 'y' to resume or any other key to quit:".

@@ -1,0 +1,1 @@
+With ai help I created while loop function that will continue asking you to enter password until it strong. If the password do not have upper, lower cases and digit it would return the mistake like this "Still weak! Make sure you have Uppercase, Lowercase, and a Number."
